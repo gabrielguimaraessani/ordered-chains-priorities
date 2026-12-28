@@ -1,0 +1,57 @@
+Integer check: 10 cubics, 208 quartics, binary rank 3.
+Prime and input: 100003 [66347, 46495, 50915, 68802, 87177, 56834, 93690, 47655, 71545]
+Full degree: 94 running residual gcd degree: 92
+Full degree: 94 running residual gcd degree: 68
+Full degree: 98 running residual gcd degree: 61
+Full degree: 96 running residual gcd degree: 58
+Full degree: 98 running residual gcd degree: 56
+Degree 56, irreducible at v=118, smooth point (83483,1).
+Discriminant multiplicity -> degree: {4: 2, 7: 2, 12: 2, 30: 2, 42: 2, 6: 4, 1: 750, 2: 1058}
+Odd support: 752 genus lower bound: 321
+degrees [(1, 1), (1, 1), (1, 1), (2, 1), (3, 1), (4, 1), (4, 1), (5, 1), (8, 1), (9, 1), (13, 1), (20, 1), (133, 1), (854, 1)]
+All 1058 double-discriminant roots are ordinary nodes in reduction.
+46 shape 1128 1164 rank 1128 adjoints 0
+47 shape 1176 1164 rank 1164 adjoints 12
+012 multiplicity 3 tangent factors [(1, 1), (1, 1), (1, 1)]
+567 multiplicity 3 tangent factors [(1, 1), (1, 1), (1, 1)]
+123 multiplicity 4 tangent factors [(1, 1), (3, 1)]
+456 multiplicity 4 tangent factors [(4, 1)]
+234 multiplicity 7 tangent factors [(1, 1), (1, 1), (5, 1)]
+345 multiplicity 7 tangent factors [(1, 1), (1, 1), (2, 1), (3, 1)]
+135 multiplicity 6 tangent factors [(1, 1), (1, 1), (2, 1), (2, 1)]
+246 multiplicity 6 tangent factors [(1, 1), (1, 1), (4, 1)]
+136 multiplicity 3 tangent factors [(3, 1)]
+146 multiplicity 3 tangent factors [(3, 1)]
+147 multiplicity 3 tangent factors [(1, 1), (1, 2)]
+036 multiplicity 3 tangent factors [(1, 1), (1, 2)]
+035 multiplicity 2 tangent factors [(1, 2)]
+247 multiplicity 2 tangent factors [(1, 2)]
+124 multiplicity 2 tangent factors [(1, 1), (1, 1)]
+356 multiplicity 2 tangent factors [(1, 1), (1, 1)]
+024 multiplicity 1 tangent factors [(1, 1)]
+357 multiplicity 1 tangent factors [(1, 1)]
+235 multiplicity 1 tangent factors [(1, 1)]
+245 multiplicity 1 tangent factors [(1, 1)]
+236 multiplicity 1 tangent factors [(1, 1)]
+145 multiplicity 1 tangent factors [(1, 1)]
+134 multiplicity 1 tangent factors [(1, 1)]
+346 multiplicity 1 tangent factors [(1, 1)]
+12 36 multiplicity 1 tangent factors [(1, 1)]
+13 46 multiplicity 1 tangent factors [(1, 1)]
+14 36 multiplicity 1 tangent factors [(1, 1)]
+14 56 multiplicity 1 tangent factors [(1, 1)]
+centre column count 72 2
+750 branch values, units checked.
+Kernel pair constructed
+du nonunits 0
+centres 77680 63421
+x 0 first ordinary 87600 cusps 19211 total 6808 rank 321
+x 1 first ordinary 22445 cusps 43534 total 65979 rank 321
+x 2 first ordinary 34506 cusps 47216 total 81722 rank 321
+x 3 first ordinary 85970 cusps 76126 total 62093 rank 321
+x 4 first ordinary 15588 cusps 11895 total 27483 rank 321
+x 5 first ordinary 24259 cusps 63991 total 88250 rank 321
+x 6 first ordinary 38185 cusps 2137 total 40322 rank 321
+x 7 first ordinary 50711 cusps 31581 total 82292 rank 321
+x 8 first ordinary 21463 cusps 23603 total 45066 rank 321
+PASS. All 9 unadjusted sums including cusps agree with the frozen-cusp sums.

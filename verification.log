@@ -1,0 +1,22 @@
+Checksums passed.
+Running descent/seven_real.py
+Distinct eighth terms for the same rational prefix: -158/329 118/91
+Running descent/elliptic.py
+[0, 1, 3, 6, 11, 16] quartic [306766116, 11515284, 769581, 315774, 15361] j= 3698705669625/219824128 mod 101: 41
+Running descent/chart.py
+PASS: tridiagonal projection under a change of centre.
+Running descent/identities.py
+Depth 16 M 47 scaled chart, endpoint direction, moving projection: passed
+Running check278/residual.py
+Three residue algebras passed. 834 geometric points over three different prefixes.
+Running check278/numrank.py
+All four rows passed.
+Running check278/boundary.py
+Verified the 20 evaluations and one jet as lower bounds on boundary length.
+Running audit/lines.py
+PASS: 30 line identities, 86670 scalar checks over F_100003.
+Running audit/variation.py
+PASS. All 9 unadjusted sums including cusps agree with the frozen-cusp sums.
+Running background/contraction.py
+PASS
+Selected computations passed. Review the mathematical steps separately.

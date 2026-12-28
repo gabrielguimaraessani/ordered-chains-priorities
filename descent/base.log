@@ -1,0 +1,7 @@
+Irreducible residual over QQ, reduction modulo 19: B**7 - 6*B**6 - 3*B**5 - 4*B**4 + 8*B**2 + 3*B - 3
+All seven solutions regular. Degree of x_7 in the power basis: 6
+The seven conjugates give seven different eighth terms.
+Distinct eighth terms for the same rational prefix: -158/329 118/91
+[0, 1, 3, 6, 11, 15] quartic [3103353, 125388, 9558, 5004, 281] j= 137707850944/4905225 mod 101: 3
+[-1, 1, 3, 6, 11, 15] quartic [27247833, -2376540, 216270, 5652, 2209] j= 4620876496/2319225 mod 101: 52
+[0, 1, 3, 6, 11, 16] quartic [306766116, 11515284, 769581, 315774, 15361] j= 3698705669625/219824128 mod 101: 41

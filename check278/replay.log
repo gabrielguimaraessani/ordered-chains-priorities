@@ -1,0 +1,26 @@
+20 cubic and 578 quartic identities verified over the integers.
+Final entry 79168 rank 906, infinity 180, quotient 299, boundary 21, squarefree residual [1, 1, 4, 5, 22, 35, 41, 169]
+Final entry 79169 rank 906, infinity 180, quotient 299, boundary 21, squarefree residual [1, 2, 3, 4, 9, 14, 23, 27, 47, 148]
+Final entry 79170 rank 906, infinity 180, quotient 299, boundary 21, squarefree residual [1, 1, 7, 53, 216]
+Final entry 79172 rank 906, infinity 180, quotient 299, boundary 21, squarefree residual [278]
+Irreducible row 79172. All 278 regular solutions, forward Jacobian rank 10, eleventh-term power rank 278.
+All four rows passed.
+Independent integer identities 20 578
+135 nonzero cubics/quartics 12 286 factor b^1 rank <= 4
+357 nonzero cubics/quartics 12 272 factor b^1 rank <= 4
+146 nonzero cubics/quartics 13 311 factor b^2 rank <= 3
+247 nonzero cubics/quartics 13 300 factor b^2 rank <= 3
+246 nonzero cubics/quartics 8 208 factor b^2 rank <= 3
+147 nonzero cubics/quartics 6 145 explicit common cubic rank <= 2
+234 nonzero cubics/quartics 0 2 only two quartics survive rank <= 2
+345 nonzero cubics/quartics 1 15 explicit common cubic rank <= 2
+456 nonzero cubics/quartics 0 2 only two quartics survive rank <= 2
+246 value and derivative vanish for independent endpoint variables.
+100003 last 79168 chart Z nine transverse, distinct centres, 246 units
+100003 last 79169 chart Z nine transverse, distinct centres, 246 units
+100003 last 79170 chart Z nine transverse, distinct centres, 246 units
+100003 last 79172 chart Z nine transverse, distinct centres, 246 units
+1000003 last 29 chart X nine transverse, distinct centres, 246 units
+1000003 last 37 chart X nine transverse, distinct centres, 246 units
+1000003 last 47 chart X nine transverse, distinct centres, 246 units
+Verified the 20 evaluations and one jet as lower bounds on boundary length.

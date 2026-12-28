@@ -1,0 +1,4 @@
+PASS: common motion on polarized lower entries, including double-root axes.
+PASS: axis inversion and limiting addition chart for symbolic depth and index.
+PASS: moving-axis displacement and its decomposition modulo the two columns.
+PASS: tridiagonal projection under a change of centre.

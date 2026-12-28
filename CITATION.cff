@@ -1,0 +1,65 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using the paper, code or data."
+type: software
+title: "Rational identification and height selection for ordered difference chains"
+version: "1.0.0"
+date-released: 2026-12-28
+authors:
+  - family-names: "Guimarães"
+    given-names: "Gabriel Magalhães Nunes"
+    orcid: "https://orcid.org/0000-0001-6289-2233"
+license: CC-BY-4.0
+repository-code: "https://github.com/gabrielguimaraessani/ordered-chains-priorities"
+keywords:
+  - "rational difference chains"
+  - "identifiability"
+  - "deck transformations"
+  - "thin sets"
+  - "height selection"
+  - "algebraic curves"
+  - "computational algebraic geometry"
+abstract: "Two notes on ordered chains of rational differences. The first proposes that 3k+1 observations suffice for rational identification at every depth k, outside a thin set of generating tuples, by excluding every nonidentity geometric deck transformation. The second proposes density-one recovery from nine observations at depth three by selecting the regular rational hypothesis of minimum height. The archive includes both English notes, their sources, exact verification programs, reference output and the background inputs, including the unpublished degree-48 manuscript."
+preferred-citation:
+  type: unpublished
+  authors:
+    - family-names: "Guimarães"
+      given-names: "Gabriel Magalhães Nunes"
+      orcid: "https://orcid.org/0000-0001-6289-2233"
+  title: "Rational identification and height selection for ordered difference chains"
+  year: 2026
+  version: "1.0.0"
+  notes: "Mathematics preprint with computational supplements."
+  url: "https://github.com/gabrielguimaraessani/ordered-chains-priorities"
+references:
+  - type: unpublished
+    authors:
+      - family-names: "Guimarães"
+        given-names: "Gabriel Magalhães Nunes"
+    title: "One more term identifies an ordered chain of rational differences"
+    year: 2026
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25688384"
+  - type: unpublished
+    authors:
+      - family-names: "Guimarães"
+        given-names: "Gabriel Magalhães Nunes"
+    title: "Arithmetic Identifiability of Ordered Rational Difference Chains"
+    year: 2026
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25724338"
+  - type: unpublished
+    authors:
+      - family-names: "Guimarães"
+        given-names: "Gabriel Magalhães Nunes"
+    title: "Gonality, Rigidity and Rational Points for Ordered Difference Chains"
+    year: 2026
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25724452"
+  - type: unpublished
+    authors:
+      - family-names: "Guimarães"
+        given-names: "Gabriel Magalhães Nunes"
+    title: "The generic Mordell–Weil group of an ordered difference chain"
+    year: 2026
+    version: "1.0.0"
+    doi: "10.5281/zenodo.25727710"

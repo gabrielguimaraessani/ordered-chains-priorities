@@ -1,0 +1,54 @@
+{
+  "title": "Rational identification and height selection for ordered difference chains",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Guimarães, Gabriel Magalhães Nunes",
+      "orcid": "0000-0001-6289-2233"
+    }
+  ],
+  "description": "<p>This preprint contains two notes on ordered chains of rational differences. The first note, <em>Rational identification of ordered difference chains at every depth</em>, proposes a proof that 3k+1 observations suffice for rational identification at every depth k, outside a thin set of generating tuples. The proposed induction excludes every nonidentity geometric deck transformation over the first 3k+1 observations. It needs no exact count of the geometric solutions in depth four or higher. The argument uses endpoint paths, variation of a six-term elliptic curve, a chart with rational polarized coordinates and two successive specializations.</p><p>The second note, <em>Selecting an ordered chain from nine observations</em>, proposes density-one recovery at depth three from nine observations by a specified minimum-height rule: among the regular rational hypotheses, select those of minimum height of the first coefficient, and for a proportion 1 − O(B^(−h/2)) of the generating tuples the unique minimizer is the supplied one. Other rational explanations of much greater height might exist. The argument uses a determinant on a surface together with residual-curve and thin-set estimates, and relies on the earlier geometric results for the nine-term curve.</p><p>The archive includes both English notes and their editable sources, the longer arguments, exact verification programs, reference output, a figure of theoretical exponents, the published v1.0.0 copies of <em>One more term identifies an ordered chain of rational differences</em> and of the rank-57 archive, and the unpublished supporting manuscript <em>The First Moving Competitor for Ordered Difference Chains</em> (background/degree-48.pdf), included unchanged for self-contained verification. The notes were prepared with AI assistance. Independent mathematical review is pending.</p>",
+  "keywords": [
+    "rational difference chains",
+    "identifiability",
+    "deck transformations",
+    "thin sets",
+    "height selection",
+    "algebraic curves",
+    "computational algebraic geometry"
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-28",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.25688384",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25724338",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25724452",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25727710",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/gabrielguimaraessani/ordered-chains-priorities/tree/v1.0.0",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Mathematical preprint, version 1.0.0. English version. License CC-BY-4.0. ORCID 0000-0001-6289-2233. Prepared with AI assistance. Independent mathematical review is pending."
+}
