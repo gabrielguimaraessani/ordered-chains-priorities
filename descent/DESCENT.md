@@ -1,6 +1,6 @@
 # Rational identification of ordered difference chains at every depth
 
-**Gabriel Magalhães Nunes Guimarães** · ORCID [0000-0001-6289-2233](https://orcid.org/0000-0001-6289-2233) · Version 1.0.0
+**Gabriel Magalhães Nunes Guimarães** · ORCID [0000-0001-6289-2233](https://orcid.org/0000-0001-6289-2233) · Version 1.0.1
 
 We propose a proof that $3k+1$ observations suffice for rational identification outside a thin set of generating tuples. The key is to exclude rational motions of the two endpoints through a generic chain. Variation of a six-term elliptic curve starts the induction. Two successive degenerations then control possible poles of a competing explanation. We use the first-axis description of [1]. Section 8 gives the variant with marked lower tuples. The argument is independent of the degree-278 computation and of high-genus Jacobian ranks.
 

@@ -1,4 +1,4 @@
-#set document(author: "Gabriel Magalhães Nunes Guimarães", title:"Rational identification of ordered difference chains at every depth",date:datetime(year:2026,month:12,day:28))
+#set document(author: "Gabriel Magalhães Nunes Guimarães", title:"Rational identification of ordered difference chains at every depth",date:datetime(year:2026,month:12,day:29))
 #let navy = rgb("#152f46")
 #let teal = rgb("#006d66")
 #let grey = rgb("#446274")
@@ -22,7 +22,7 @@
   #line(length:100%,stroke:.5pt+light)],
   footer:context [#line(length:100%,stroke:.5pt+light)
    #v(-3pt)
-   #sf([28 DECEMBER 2026   /   VERSION 1.0.0],sz:8pt,col:grey)#h(1fr)#sf([#counter(page).display("1")  /  #counter(page).final().at(0)],sz:8pt)])
+   #sf([29 DECEMBER 2026   /   VERSION 1.0.1],sz:8pt,col:grey)#h(1fr)#sf([#counter(page).display("1")  /  #counter(page).final().at(0)],sz:8pt)])
 #set text(font:"Libertinus Serif",size:11.6pt,fill:navy,lang:"en")
 #set par(justify:true,leading:.66em,spacing:.8em)
 #show heading.where(level:1): it => block(above:0pt,below:6pt)[#text(it.body,size:21.3pt,weight:"semibold")]
@@ -43,7 +43,7 @@
 #v(2pt)
 #sf([Proposed theorem and proof   /   Independent mathematical review pending],sz:9.5pt)
 #v(6pt)
-#text(size:12pt,weight:"semibold")[Gabriel Magalhães Nunes Guimarães] #h(1fr) #sf([#link("https://orcid.org/0000-0001-6289-2233")[ORCID 0000-0001-6289-2233]   ·   Version 1.0.0],sz:9pt)
+#text(size:12pt,weight:"semibold")[Gabriel Magalhães Nunes Guimarães] #h(1fr) #sf([#link("https://orcid.org/0000-0001-6289-2233")[ORCID 0000-0001-6289-2233]   ·   Version 1.0.1],sz:9pt)
 #v(8pt)
 
 We propose a proof that $3 k + 1$ observations suffice for rational identification outside a thin set of generating tuples. The key is to exclude rational motions of the two endpoints through a generic chain. Variation of a six-term elliptic curve starts the induction. Two successive degenerations then control possible poles of a competing explanation. We use the first-axis description of \[1\]. Section 8 gives the variant with marked lower tuples. The argument is independent of the degree-278 computation and of high-genus Jacobian ranks.

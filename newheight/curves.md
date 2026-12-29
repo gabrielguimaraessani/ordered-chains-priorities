@@ -95,14 +95,13 @@ $$
 $$
 A curve vertical over $t$ contributes at most one point. A geometric component not defined over $\mathbb Q$ contains rational points only in its intersection with a distinct conjugate. Its contribution is at most the square of its degree by Bézout. These costs sum to $O(M^2)$.
 
-For a remaining curve of degree $\delta$ project to each plane $(t,z_i)$. Each image curve has degree $b_i\le\delta$. If some $b_i\ge K_0$ for a sufficiently large **fixed** $K_0=K_0(C,\epsilon)$, use Binyamini–Cluckers–Novikov [2, Theorem 1] on the corresponding geometrically integral plane curve. The selected points have distinct $t$, so no factor for the projection degree is needed. Their count is at most
+For each remaining geometrically integral curve use its ordinary projective closure in the fixed affine embedding. The individual coordinate bounds give
 $$
- \ll b_i^2 B^{2C/b_i}(\log(2B))^{O(1)}
- \ll_\epsilon \delta^2 B^\epsilon ,
+ H([1:x_1:\dots:x_N])\le\prod H(x_i)\le B^{C'}
 $$
-enlarging $C$ once to bound all coordinates including $t$. This is where quadratic dependence on the degree matters. If every $b_i<K_0$, then $\delta\le K_0^r$. Indeed the $r$ separate plane equations have finite generic fibre over $t$, and a dominant curve is a component of their common zero set. Apply the degree bound for intersection of hypersurfaces. In particular a large extension obtained by combining many small extensions causes no problem since $r$ is fixed.
+for an enlarged fixed exponent. Binyamini–Cluckers–Kato [2, Theorem 1] now gives a bound $O(\delta^2 B^{2C'/\delta}(\log(2B))^{12})$ for the number on a curve of degree $\delta$. Choose the fixed cutoff $K>4C'/\epsilon$. Summing over $\delta>K$ costs $O_\epsilon(M^2 B^\epsilon)$ by the bound on total degree. The remaining components have bounded degree.
 
-For these bounded-degree components with $e<\Gamma$ apply Section 3 once at $K=K_0^r$. Their entire contribution is in the stated thin set. If $e\ge\Gamma$, choose a small integral linear combination $z$ of the $z_i$ separating the $e$ geometric generic points. For each pair of points the forbidden coefficients form one hyperplane. A grid with side length greater than $\binom e2$ suffices. This plane projection has $z$-degree $e$ in the defining equation and bounded total degree. Coordinate heights remain $B^{O(1)}$. The coefficient-free variant of (1) gives $O_\epsilon(B^{h/\Gamma+\epsilon})$ points on each such component. Summing proves (3).
+For these bounded-degree components with $e<\Gamma$ apply Section 3 once at this fixed cutoff $K$. Their entire contribution is in the stated thin set. If $e\ge\Gamma$, choose a small integral linear combination $z$ of the $z_i$ separating the $e$ geometric generic points. For each pair of points the forbidden coefficients form one hyperplane. A grid with side length greater than $\binom e2$ suffices. This plane projection has $z$-degree $e$ in the defining equation and bounded total degree. Coordinate heights remain $B^{O(1)}$. The coefficient-free variant of (1) gives $O_\epsilon(B^{h/\Gamma+\epsilon})$ points on each such component. Summing proves (3).
 
 When $M=B^{\gamma+o(1)}$, division by the slice cardinality scale $B^h$ and summation give an exceptional proportion outside the fixed thin set of
 $$
@@ -117,5 +116,5 @@ For $\Gamma>4$ this follows from $M B^{h/\Gamma}\le (M^2+B^{2h/\Gamma})/2$ with 
 ## References
 
 1. T. Buggenhout, R. Cluckers, P. Salberger, T. Santens and F. Vermeulen, [Serre's question on thin sets in projective space](https://arxiv.org/pdf/2506.13471), §§3.1–3.2. The fixed-cover slicing and averaging in Sections 1–2 above are given explicitly for the present boxes.
-2. G. Binyamini, R. Cluckers and D. Novikov, [Bounds for rational points on algebraic curves, optimal in the degree, and dimension growth](https://arxiv.org/pdf/2302.04209), Theorem 1. This theorem uses the separate heights of the two affine coordinates.
+2. G. Binyamini, R. Cluckers and F. Kato, [Sharp bounds for the number of rational points on algebraic curves and dimension growth, over all global fields](https://arxiv.org/pdf/2401.03982), Theorem 1. The height is projective.
 3. P. Samuel, [Lectures on Old and New Results on Algebraic Curves](https://mathweb.tifr.res.in/Documents/Publications/Lectures/tifr36.pdf), Tata Institute, 1966, Introduction, theorem of Manin and Grauert. Used only for comparison.

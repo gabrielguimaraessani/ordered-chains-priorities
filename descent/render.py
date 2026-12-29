@@ -5,7 +5,7 @@ import re,typst
 src=Path('DESCENT.md').read_text()
 src=src[src.index('\n'):]
 # The author line under the Markdown title is already part of header.typ.
-author='**Gabriel Magalhães Nunes Guimarães** · ORCID [0000-0001-6289-2233](https://orcid.org/0000-0001-6289-2233) · Version 1.0.0'
+author='**Gabriel Magalhães Nunes Guimarães** · ORCID [0000-0001-6289-2233](https://orcid.org/0000-0001-6289-2233) · Version 1.0.1'
 if src.lstrip('\n').startswith(author):
     src=src.lstrip('\n')[len(author):]
 def render(s):

@@ -1,4 +1,4 @@
-#set document(author: "Gabriel Magalhães Nunes Guimarães", title:"Selecting an ordered chain from nine observations",date:datetime(year:2026,month:12,day:28))
+#set document(author: "Gabriel Magalhães Nunes Guimarães", title:"Selecting an ordered chain from nine observations",date:datetime(year:2026,month:12,day:29))
 #let navy = rgb("#152f46")
 #let teal = rgb("#006d66")
 #let grey = rgb("#446274")
@@ -22,7 +22,7 @@
   #line(length:100%,stroke:.5pt+light)],
   footer:context [#line(length:100%,stroke:.5pt+light)
    #v(-3pt)
-   #sf([28 DECEMBER 2026   /   VERSION 1.0.0],sz:8pt,col:grey)#h(1fr)#sf([#counter(page).display("1")  /  #counter(page).final().at(0)],sz:8pt)])
+   #sf([29 DECEMBER 2026   /   VERSION 1.0.1],sz:8pt,col:grey)#h(1fr)#sf([#counter(page).display("1")  /  #counter(page).final().at(0)],sz:8pt)])
 #set text(font:"Libertinus Serif",size:12.9pt,fill:navy,lang:"en")
 #set par(justify:true,leading:.74em,spacing:.8em)
 #show heading.where(level:1): it => block(above:0pt,below:6pt)[#text(it.body,size:21.3pt,weight:"semibold")]
@@ -43,7 +43,7 @@
 #v(4pt)
 #sf([Research brief   /   Height bounds, predictions and exact hypothesis selection],sz:9.6pt)
 #v(6pt)
-#text(size:12pt,weight:"semibold")[Gabriel Magalhães Nunes Guimarães] #h(1fr) #sf([#link("https://orcid.org/0000-0001-6289-2233")[ORCID 0000-0001-6289-2233]   ·   Version 1.0.0],sz:9pt)
+#text(size:12pt,weight:"semibold")[Gabriel Magalhães Nunes Guimarães] #h(1fr) #sf([#link("https://orcid.org/0000-0001-6289-2233")[ORCID 0000-0001-6289-2233]   ·   Version 1.0.1],sz:9pt)
 #v(8pt)
 We seek three ordered layers of adjacent differences
 $ T_(A,B)(x,z) = frac(z-x,1+A x + B x z), $
@@ -99,9 +99,9 @@ Vary one generating coordinate $t$ along which the Jacobian varies. Freeze the o
 The real upper bound on an evaluation determinant has leading coefficient $2sqrt(h L\/(2D))$ in units of $m^(3\/2) log B$. For $u,v$ of order $B^alpha$, summing local multiplicity divisibilities gives lower coefficient $2sqrt(2)alpha\/3$. Thus any $alpha>gamma=3sqrt(h L\/D)\/2$ gives an auxiliary equation. The cut produces curves of total degree $O(B^alpha)$, or the slice already has $O(B^(2alpha))$ chosen points.
 
 #sub[The curves left by the cut]
-Select at most one rational rival per input. Large-degree curves cost $O(B^(2alpha+epsilon))$ by a plane projection and the degree-quadratic estimate of Binyamini, Cluckers and Novikov. For bounded-degree curves projecting to $t$ with degree below 49, the Abel map and variation exclude a positive-dimensional family over the frozen generic base. Their contribution is confined to one thin set. Higher projection degrees cost $O(B^(alpha+h\/49+epsilon))$. Divide by the slice size scale $B^h$ and choose $gamma<alpha<h\/2$ to obtain the proposed estimate.
+Select at most one rational rival per input. Large-degree curves cost $O(B^(2alpha+epsilon))$ by applying the projective-height, degree-quadratic estimate of Binyamini, Cluckers and Kato to their projective closures. For bounded-degree curves projecting to $t$ with degree below 49, the Abel map and variation exclude a positive-dimensional family over the frozen generic base. Their contribution is confined to one thin set. Higher projection degrees cost $O(B^(alpha+h\/49+epsilon))$. Divide by the slice size scale $B^h$ and choose $gamma<alpha<h\/2$ to obtain the proposed estimate.
 
 #sub[Sources and limits]
 The supplement contains the proofs in #raw("SURFACE.md") and #raw("curves.md"), with the earlier geometric computations in the background archives. The additional factor-degree results use the exceptional targets in #raw("SUBSETS.md"). The height estimate requires neither the proposed rank 57 nor a uniform upper bound on all rational-point heights.
 
-#caption[External methods · Buggenhout et al., arXiv:2506.13471, Lemmas 3.5–3.6. Binyamini, Cluckers and Novikov, arXiv:2302.04209, Theorem 1. Mustaţă, Zeta functions in algebraic geometry, Theorem 6.1. The application and the exponent above are proposals in this note.]
+#caption[External methods · Buggenhout et al., arXiv:2506.13471, Lemmas 3.5–3.6. Binyamini, Cluckers and Kato, arXiv:2401.03982, Theorem 1. Mustaţă, Zeta functions in algebraic geometry, Theorem 6.1. The application and the exponent above are proposals in this note.]

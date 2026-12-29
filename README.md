@@ -1,14 +1,16 @@
 # Rational identification and height selection for ordered difference chains
 
-**Preprint · Version 1.0.0 · 28 December 2026**
+**Preprint · Version 1.0.1 · 29 December 2026**
 
-**Author:** Gabriel Magalhães Nunes Guimarães · **ORCID:** [0000-0001-6289-2233](https://orcid.org/0000-0001-6289-2233) · **Version:** 1.0.0 · **License:** [CC-BY-4.0](LICENSE)
+**Author:** Gabriel Magalhães Nunes Guimarães · **ORCID:** [0000-0001-6289-2233](https://orcid.org/0000-0001-6289-2233) · **Version:** 1.0.1 · **License:** [CC-BY-4.0](LICENSE)
 
 **Repository:** [https://github.com/gabrielguimaraessani/ordered-chains-priorities](https://github.com/gabrielguimaraessani/ordered-chains-priorities)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25728779.svg)](https://doi.org/10.5281/zenodo.25728779)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25728778.svg)](https://doi.org/10.5281/zenodo.25728778)
 
-This version (v1.0.0) is archived on Zenodo. Version DOI: [10.5281/zenodo.25728779](https://doi.org/10.5281/zenodo.25728779). Concept DOI (all versions): [10.5281/zenodo.25728778](https://doi.org/10.5281/zenodo.25728778). Zenodo record: https://zenodo.org/records/25728779
+The Zenodo version DOI for v1.0.1 is pending. Concept DOI (all versions): [10.5281/zenodo.25728778](https://doi.org/10.5281/zenodo.25728778). Previous version (v1.0.0) DOI: [10.5281/zenodo.25728779](https://doi.org/10.5281/zenodo.25728779). Previous Zenodo record: https://zenodo.org/records/25728779
+
+Version 1.0.1 corrects the height normalization used for the uniform count of rational points on large-degree curves. See [CORRIGENDUM.md](CORRIGENDUM.md) and [CHANGELOG.md](CHANGELOG.md). The mathematical content of the rational-identification note and the stated selection exponents are unchanged.
 
 This preprint contains two notes, which are proposed arguments, prepared with AI assistance. They have not undergone external peer review. No claim of historical priority is intended. The inherited background is retained separately under `background/`, including the unpublished supporting manuscript `background/degree-48.pdf` (*The First Moving Competitor for Ordered Difference Chains*), which is included unchanged for self-contained verification and is not itself a published preprint.
 
