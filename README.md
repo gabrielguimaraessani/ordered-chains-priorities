@@ -6,9 +6,9 @@
 
 **Repository:** [https://github.com/gabrielguimaraessani/ordered-chains-priorities](https://github.com/gabrielguimaraessani/ordered-chains-priorities)
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25728778.svg)](https://doi.org/10.5281/zenodo.25728778)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25748995.svg)](https://doi.org/10.5281/zenodo.25748995)
 
-The Zenodo version DOI for v1.0.1 is pending. Concept DOI (all versions): [10.5281/zenodo.25728778](https://doi.org/10.5281/zenodo.25728778). Previous version (v1.0.0) DOI: [10.5281/zenodo.25728779](https://doi.org/10.5281/zenodo.25728779). Previous Zenodo record: https://zenodo.org/records/25728779
+This version (v1.0.1) is archived on Zenodo. Version DOI: [10.5281/zenodo.25748995](https://doi.org/10.5281/zenodo.25748995). Concept DOI (all versions): [10.5281/zenodo.25728778](https://doi.org/10.5281/zenodo.25728778). Zenodo record: https://zenodo.org/records/25748995. Previous version (v1.0.0) remains preserved; its DOI: [10.5281/zenodo.25728779](https://doi.org/10.5281/zenodo.25728779). Previous Zenodo record: https://zenodo.org/records/25728779
 
 Version 1.0.1 corrects the height normalization used for the uniform count of rational points on large-degree curves. See [CORRIGENDUM.md](CORRIGENDUM.md) and [CHANGELOG.md](CHANGELOG.md). The mathematical content of the rational-identification note and the stated selection exponents are unchanged.
 

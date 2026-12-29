@@ -10,14 +10,20 @@ authors:
     orcid: "https://orcid.org/0000-0001-6289-2233"
 license: CC-BY-4.0
 repository-code: "https://github.com/gabrielguimaraessani/ordered-chains-priorities"
-doi: "10.5281/zenodo.25728778"
+doi: "10.5281/zenodo.25748995"
 identifiers:
   - type: doi
+    value: "10.5281/zenodo.25748995"
+    description: "Version DOI for release v1.0.1 on Zenodo"
+  - type: doi
     value: "10.5281/zenodo.25728779"
-    description: "Previous version DOI for release v1.0.0 on Zenodo; the version DOI for v1.0.1 is pending"
+    description: "Previous version DOI for release v1.0.0 on Zenodo (preserved)"
   - type: doi
     value: "10.5281/zenodo.25728778"
     description: "Concept DOI representing all versions on Zenodo"
+  - type: url
+    value: "https://zenodo.org/records/25748995"
+    description: "Zenodo record for release v1.0.1"
   - type: url
     value: "https://zenodo.org/records/25728779"
     description: "Zenodo record for release v1.0.0"
@@ -39,9 +45,9 @@ preferred-citation:
   title: "Rational identification and height selection for ordered difference chains"
   year: 2026
   version: "1.0.1"
-  notes: "Mathematics preprint with computational supplements. The DOI identifies the concept (all versions); the version DOI for v1.0.1 is pending. Previous version v1.0.0 DOI: 10.5281/zenodo.25728779."
-  url: "https://doi.org/10.5281/zenodo.25728778"
-  doi: "10.5281/zenodo.25728778"
+  notes: "Mathematics preprint with computational supplements. Concept DOI (all versions): 10.5281/zenodo.25728778. Previous version v1.0.0 DOI: 10.5281/zenodo.25728779."
+  url: "https://doi.org/10.5281/zenodo.25748995"
+  doi: "10.5281/zenodo.25748995"
 references:
   - type: unpublished
     authors:
